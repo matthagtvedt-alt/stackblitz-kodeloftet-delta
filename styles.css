@@ -1,0 +1,21 @@
+
+:root {
+  --darkColor: #000;
+  --lightColor: #fff;
+  --primaryColor: #ec8;
+  --secondaryColor: #59e;
+  --accentPrimColor: #cb9;
+  --accentSecColor: #78b;
+  --defaultSpacing: 1.6rem;
+  --defaultFontFamily: Arial, Helvetica, sans-serif;
+}
+
+html{
+  font-size: 10px;
+}
+
+body {
+  font-family: var(--defaultFontFamily);
+  font-size: 1.6rem;
+  background-color: #eee;
+}
